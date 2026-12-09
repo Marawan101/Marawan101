@@ -1,0 +1,23 @@
+# Marawan Elgendy
+
+**Junior Accountant & Data Analyst** · Egypt
+
+Accounting and Finance graduate from Tanta University (May 2026), with eight months of hands-on accounting and auditing training at Al Madi Office for Accounting and Auditing (February to September 2026). I work on the reporting side of the numbers: clean the data, model it, and build the dashboard that answers the question.
+
+## What I work with
+
+- **Accounting:** journal entries, trial balance, bank reconciliations, payroll, e-invoicing
+- **Analysis:** Excel (Power Query, PivotTables, dashboards), Power BI (DAX, data modeling), SQL
+- **Certified:** Microsoft Office Specialist Associate and Expert (Office 365), Data Analysis with Excel and Power BI
+
+## Projects
+
+| Project | What it shows | Tools |
+| --- | --- | --- |
+| [Sales Analysis Dashboard 2024 to 2025](https://github.com/Marawan101/Sales-Analysis-PowerBI-2024-2025) | Multi-page report on sales performance across two years: KPIs, monthly trends, and the 2024 vs 2025 comparison | Power BI, DAX, Power Query |
+
+## Open to
+
+Junior accountant, audit assistant and data analyst roles in Cairo, Alexandria, other governorates, and remote.
+
+Find me on [LinkedIn](https://www.linkedin.com/in/marawan-elgendy-0530a9362).
