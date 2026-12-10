@@ -1,4 +1,9 @@
-<img src="images/banner-strip.png" alt="Marawan Elgendy, junior accountant and data analyst" width="100%">
+<img src="images/header-anim.gif" alt="Marawan Elgendy, junior accountant and data analyst" width="100%">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2200&pause=700&vCenter=true&center=true&width=846&height=40&lines=Junior+Accountant;Data+Analyst;Power+BI;Excel;Power+Query&color=2FD3E0">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2200&pause=700&vCenter=true&center=true&width=846&height=40&lines=Junior+Accountant;Data+Analyst;Power+BI;Excel;Power+Query&color=1E6FD9" alt="Junior Accountant, Data Analyst, Power BI, Excel, Power Query">
+</picture>
 
 Accounting and Finance graduate from Tanta University (May 2026), with eight months of hands-on accounting and auditing training at Al Madi Office for Accounting and Auditing (February to September 2026). I work on the reporting side of the numbers: clean the data, model it, and build the report or dashboard that answers the question.
 
