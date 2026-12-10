@@ -22,5 +22,3 @@ Two dashboards so far, one in Power BI and one in Excel. Both start from a raw t
 ## Open to
 
 Junior accountant, audit assistant and data analyst roles in Cairo, Alexandria, other governorates, and remote.
-
-Find me on [LinkedIn](https://www.linkedin.com/in/marawan-elgendy-0530a9362).
