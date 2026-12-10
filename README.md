@@ -15,6 +15,7 @@ Accounting and Finance graduate from Tanta University (May 2026), with eight mon
 | Project | What it shows | Tools |
 | --- | --- | --- |
 | [Sales Analysis Dashboard 2024 to 2025](https://github.com/Marawan101/Sales-Analysis-PowerBI-2024-2025) | Multi-page report on sales performance across two years: KPIs, monthly trends, and the 2024 vs 2025 comparison | Power BI, DAX, Power Query |
+| [HR Employee Analysis](https://github.com/Marawan101/HR-Employee-Analysis-Excel) | 999-row employee database cleaned and analysed: five fields derived from national ID numbers, pay explained by grade, and the duplicate key that changes the headcount | Excel, structured tables, VLOOKUP, DATEDIF |
 
 ## Open to
 
