@@ -28,7 +28,7 @@ Two dashboards so far, one in Power BI and one in Excel. Both start from a raw t
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Marawan101/Sales-Analysis-PowerBI-2024-2025"><img src="images/card-sales.png" width="380" alt="Sales dashboard in Power BI: gross and net sales, order count and monthly trend"></a>
+<a href="https://github.com/Marawan101/Sales-Analysis-PowerBI-2024-2025"><img src="images/card-sales.png" width="100%" alt="Sales dashboard in Power BI: gross and net sales, order count and monthly trend"></a>
 <br>
 <a href="https://github.com/Marawan101/Sales-Analysis-PowerBI-2024-2025"><strong>Sales Analysis Dashboard 2024 to 2025</strong></a>
 <br>
@@ -37,7 +37,7 @@ Two-year sales report: gross and net sales, returns, order volume, monthly trend
 <sub>Power BI, DAX, Power Query</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Marawan101/HR-Employee-Analysis-Excel"><img src="images/card-hr.png" width="380" alt="HR dashboard in Excel: headcount, average salary and work force by position"></a>
+<a href="https://github.com/Marawan101/HR-Employee-Analysis-Excel"><img src="images/card-hr.png" width="100%" alt="HR dashboard in Excel: headcount, average salary and work force by position"></a>
 <br>
 <a href="https://github.com/Marawan101/HR-Employee-Analysis-Excel"><strong>HR Employee Analysis</strong></a>
 <br>
