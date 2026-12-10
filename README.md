@@ -25,6 +25,8 @@ Two dashboards so far, one in Power BI and one in Excel. Both start from a raw t
 
 ![Journal entries](https://img.shields.io/badge/Journal%20entries-0B1B33?style=for-the-badge) ![Reconciliations](https://img.shields.io/badge/Reconciliations-0B1B33?style=for-the-badge) ![Payroll](https://img.shields.io/badge/Payroll-0B1B33?style=for-the-badge) ![E-invoicing](https://img.shields.io/badge/E%E2%80%91invoicing-0B1B33?style=for-the-badge)
 
+<img src="images/tech-drift.webp" alt="Excel, Power BI, Power Query, DAX and SQL" width="100%">
+
 **Certified:** Microsoft Office Specialist Associate and Expert (Office 365), Data Analysis with Excel and Power BI
 
 <img src="images/band-projects.png" alt="Projects" width="100%">
