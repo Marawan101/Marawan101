@@ -8,18 +8,18 @@ Two dashboards so far, one in Power BI and one in Excel. Both start from a raw t
 
 **Analysis**
 
-![Excel](https://img.shields.io/badge/Excel-4F6559?style=flat-square)
-![Power Query](https://img.shields.io/badge/Power%20Query-4F6559?style=flat-square)
-![Power BI](https://img.shields.io/badge/Power%20BI-4F6559?style=flat-square)
-![DAX](https://img.shields.io/badge/DAX-4F6559?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-4F6559?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-1E6FD9?style=flat-square)
+![Power Query](https://img.shields.io/badge/Power%20Query-1E6FD9?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power%20BI-1E6FD9?style=flat-square)
+![DAX](https://img.shields.io/badge/DAX-1E6FD9?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-1E6FD9?style=flat-square)
 
 **Accounting**
 
-![Journal entries](https://img.shields.io/badge/Journal%20entries-7A5A32?style=flat-square)
-![Reconciliations](https://img.shields.io/badge/Reconciliations-7A5A32?style=flat-square)
-![Payroll](https://img.shields.io/badge/Payroll-7A5A32?style=flat-square)
-![E-invoicing](https://img.shields.io/badge/E--invoicing-7A5A32?style=flat-square)
+![Journal entries](https://img.shields.io/badge/Journal%20entries-0B1B33?style=flat-square)
+![Reconciliations](https://img.shields.io/badge/Reconciliations-0B1B33?style=flat-square)
+![Payroll](https://img.shields.io/badge/Payroll-0B1B33?style=flat-square)
+![E-invoicing](https://img.shields.io/badge/E--invoicing-0B1B33?style=flat-square)
 
 **Certified:** Microsoft Office Specialist Associate and Expert (Office 365), Data Analysis with Excel and Power BI
 
@@ -55,6 +55,6 @@ Junior accountant, audit assistant and data analyst roles in Cairo, Alexandria, 
 <img src="images/band-contact.png" alt="Contact" width="100%">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/marawan-elgendy-0530a9362)
-[![GitHub](https://img.shields.io/badge/GitHub-4F6559?style=flat-square)](https://github.com/Marawan101)
+[![GitHub](https://img.shields.io/badge/GitHub-1E6FD9?style=flat-square)](https://github.com/Marawan101)
 
 <img src="images/footer.png" alt="Marawan Elgendy, Egypt" width="100%">
