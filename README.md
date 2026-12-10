@@ -6,11 +6,11 @@ Two dashboards so far, one in Power BI and one in Excel. Both start from a raw t
 
 > Open to junior accountant, audit assistant and data analyst roles in Cairo, Alexandria, other governorates, and remote.
 
-## 🌐 Socials
+<img src="images/band-socials.png" alt="Socials" width="100%">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white)](https://www.linkedin.com/in/marawan-elgendy-0530a9362) [![GitHub](https://img.shields.io/badge/GitHub-0B1B33?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Marawan101)
 
-## 💻 Tech Stack
+<img src="images/band-tech.png" alt="Tech stack" width="100%">
 
 **Data and analysis**
 
@@ -22,7 +22,7 @@ Two dashboards so far, one in Power BI and one in Excel. Both start from a raw t
 
 **Certified:** Microsoft Office Specialist Associate and Expert (Office 365), Data Analysis with Excel and Power BI
 
-## 📈 Projects
+<img src="images/band-projects.png" alt="Projects" width="100%">
 
 <table>
 <tr>
