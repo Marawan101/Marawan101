@@ -4,7 +4,7 @@ Accounting and Finance graduate from Tanta University (May 2026), with eight mon
 
 Two dashboards so far, one in Power BI and one in Excel. Both start from a raw table and end in something a manager can read without an explanation.
 
-## What I work with
+<img src="images/band-skills.png" alt="What I work with" width="100%">
 
 **Analysis**
 
@@ -23,7 +23,7 @@ Two dashboards so far, one in Power BI and one in Excel. Both start from a raw t
 
 **Certified:** Microsoft Office Specialist Associate and Expert (Office 365), Data Analysis with Excel and Power BI
 
-## Projects
+<img src="images/band-projects.png" alt="Projects" width="100%">
 
 <table>
 <tr>
@@ -48,11 +48,13 @@ Two-year sales report: gross and net sales, returns, order volume, monthly trend
 </tr>
 </table>
 
-## Open to
+<img src="images/band-open.png" alt="Open to" width="100%">
 
 Junior accountant, audit assistant and data analyst roles in Cairo, Alexandria, other governorates, and remote.
 
-## Contact
+<img src="images/band-contact.png" alt="Contact" width="100%">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/marawan-elgendy-0530a9362)
-[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square)](https://github.com/Marawan101)
+[![GitHub](https://img.shields.io/badge/GitHub-4F6559?style=flat-square)](https://github.com/Marawan101)
+
+<img src="images/footer.png" alt="Marawan Elgendy, Egypt" width="100%">
