@@ -1,6 +1,4 @@
-# Marawan Elgendy
-
-**Junior Accountant & Data Analyst** · Egypt
+<img src="images/banner.png" alt="Marawan Elgendy, junior accountant and data analyst" width="100%">
 
 Accounting and Finance graduate from Tanta University (May 2026), with eight months of hands-on accounting and auditing training at Al Madi Office for Accounting and Auditing (February to September 2026). I work on the reporting side of the numbers: clean the data, model it, and build the report or dashboard that answers the question.
 
@@ -8,13 +6,26 @@ Two dashboards so far, one in Power BI and one in Excel. Both start from a raw t
 
 ## What I work with
 
-- **Accounting:** journal entries, trial balance, bank reconciliations, payroll, e-invoicing
-- **Analysis:** Excel (Power Query, PivotTables, dashboards), Power BI (DAX, data modeling), SQL
-- **Certified:** Microsoft Office Specialist Associate and Expert (Office 365), Data Analysis with Excel and Power BI
+**Analysis**
+
+![Excel](https://img.shields.io/badge/Excel-4F6559?style=flat-square)
+![Power Query](https://img.shields.io/badge/Power%20Query-4F6559?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power%20BI-4F6559?style=flat-square)
+![DAX](https://img.shields.io/badge/DAX-4F6559?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-4F6559?style=flat-square)
+
+**Accounting**
+
+![Journal entries](https://img.shields.io/badge/Journal%20entries-7A5A32?style=flat-square)
+![Reconciliations](https://img.shields.io/badge/Reconciliations-7A5A32?style=flat-square)
+![Payroll](https://img.shields.io/badge/Payroll-7A5A32?style=flat-square)
+![E-invoicing](https://img.shields.io/badge/E--invoicing-7A5A32?style=flat-square)
+
+**Certified:** Microsoft Office Specialist Associate and Expert (Office 365), Data Analysis with Excel and Power BI
 
 ## Projects
 
-| Project | What it shows | Tools |
+| Project | What it shows | Built with |
 | --- | --- | --- |
 | [Sales Analysis Dashboard 2024 to 2025](https://github.com/Marawan101/Sales-Analysis-PowerBI-2024-2025) | Two-year sales report: gross and net sales, returns, order volume, monthly trends, and 2024 against 2025 | Power BI, DAX, Power Query |
 | [HR Employee Analysis](https://github.com/Marawan101/HR-Employee-Analysis-Excel) | 999-row employee database cleaned, analysed and turned into an interactive dashboard, including the duplicate key that changes the headcount | Excel, pivot tables, slicers, VLOOKUP |
@@ -22,3 +33,8 @@ Two dashboards so far, one in Power BI and one in Excel. Both start from a raw t
 ## Open to
 
 Junior accountant, audit assistant and data analyst roles in Cairo, Alexandria, other governorates, and remote.
+
+## Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/marawan-elgendy-0530a9362)
+[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square)](https://github.com/Marawan101)
