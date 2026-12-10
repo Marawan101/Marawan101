@@ -2,7 +2,9 @@
 
 **Junior Accountant & Data Analyst** · Egypt
 
-Accounting and Finance graduate from Tanta University (May 2026), with eight months of hands-on accounting and auditing training at Al Madi Office for Accounting and Auditing (February to September 2026). I work on the reporting side of the numbers: clean the data, model it, and build the dashboard that answers the question.
+Accounting and Finance graduate from Tanta University (May 2026), with eight months of hands-on accounting and auditing training at Al Madi Office for Accounting and Auditing (February to September 2026). I work on the reporting side of the numbers: clean the data, model it, and build the report or dashboard that answers the question.
+
+Two dashboards so far, one in Power BI and one in Excel. Both start from a raw table and end in something a manager can read without an explanation.
 
 ## What I work with
 
@@ -14,8 +16,8 @@ Accounting and Finance graduate from Tanta University (May 2026), with eight mon
 
 | Project | What it shows | Tools |
 | --- | --- | --- |
-| [Sales Analysis Dashboard 2024 to 2025](https://github.com/Marawan101/Sales-Analysis-PowerBI-2024-2025) | Multi-page report on sales performance across two years: KPIs, monthly trends, and the 2024 vs 2025 comparison | Power BI, DAX, Power Query |
-| [HR Employee Analysis](https://github.com/Marawan101/HR-Employee-Analysis-Excel) | 999-row employee database cleaned, analysed and turned into an interactive Excel dashboard: five fields derived from national ID numbers, pay explained by grade, and the duplicate key that changes the headcount | Excel, structured tables, VLOOKUP, DATEDIF |
+| [Sales Analysis Dashboard 2024 to 2025](https://github.com/Marawan101/Sales-Analysis-PowerBI-2024-2025) | Two-year sales report: gross and net sales, returns, order volume, monthly trends, and 2024 against 2025 | Power BI, DAX, Power Query |
+| [HR Employee Analysis](https://github.com/Marawan101/HR-Employee-Analysis-Excel) | 999-row employee database cleaned, analysed and turned into an interactive dashboard, including the duplicate key that changes the headcount | Excel, pivot tables, slicers, VLOOKUP |
 
 ## Open to
 
